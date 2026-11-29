@@ -18,6 +18,7 @@ https://openalex.org/W1897149844
 https://openalex.org/W1902575419
 https://openalex.org/W1905058580
 https://openalex.org/W1912672559
+https://openalex.org/W1928998639
 https://openalex.org/W1944558458
 https://openalex.org/W1946252112
 https://openalex.org/W1963673462
@@ -467,6 +468,7 @@ https://openalex.org/W2937440490
 https://openalex.org/W2940726923
 https://openalex.org/W2944540884
 https://openalex.org/W2944611832
+https://openalex.org/W2949273159
 https://openalex.org/W2949275660
 https://openalex.org/W2949543964
 https://openalex.org/W2950375827
