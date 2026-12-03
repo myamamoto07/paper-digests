@@ -444,6 +444,7 @@ https://openalex.org/W2810852503
 https://openalex.org/W2818417770
 https://openalex.org/W2883573930
 https://openalex.org/W2886752110
+https://openalex.org/W2887909476
 https://openalex.org/W2890257396
 https://openalex.org/W2891230948
 https://openalex.org/W2894662039
@@ -589,6 +590,7 @@ https://openalex.org/W4385999933
 https://openalex.org/W4386152544
 https://openalex.org/W4391925485
 https://openalex.org/W4394578957
+https://openalex.org/W4400770247
 https://openalex.org/W4406365831
 https://openalex.org/W581977681
 https://openalex.org/W72392028
