@@ -379,6 +379,7 @@ https://openalex.org/W2526546796
 https://openalex.org/W2528009933
 https://openalex.org/W2528302205
 https://openalex.org/W2528414896
+https://openalex.org/W2537247270
 https://openalex.org/W2537679995
 https://openalex.org/W2549881333
 https://openalex.org/W2550031966
