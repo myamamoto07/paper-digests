@@ -467,6 +467,7 @@ https://openalex.org/W2911487850
 https://openalex.org/W2911701742
 https://openalex.org/W2912491890
 https://openalex.org/W2912664120
+https://openalex.org/W2912670585
 https://openalex.org/W2912729292
 https://openalex.org/W2913696992
 https://openalex.org/W2914232633
@@ -488,6 +489,7 @@ https://openalex.org/W2950375827
 https://openalex.org/W2950709739
 https://openalex.org/W2951553270
 https://openalex.org/W2952346218
+https://openalex.org/W2952673268
 https://openalex.org/W2952686929
 https://openalex.org/W2952883732
 https://openalex.org/W2953159153
@@ -507,10 +509,12 @@ https://openalex.org/W2970480306
 https://openalex.org/W2970686316
 https://openalex.org/W2972999459
 https://openalex.org/W2977895995
+https://openalex.org/W2979994192
 https://openalex.org/W2981477552
 https://openalex.org/W2982167270
 https://openalex.org/W2982685163
 https://openalex.org/W2983514836
+https://openalex.org/W2983765585
 https://openalex.org/W2986932567
 https://openalex.org/W2989074529
 https://openalex.org/W2991007563
@@ -603,6 +607,7 @@ https://openalex.org/W4386152544
 https://openalex.org/W4391925485
 https://openalex.org/W4394578957
 https://openalex.org/W4400770247
+https://openalex.org/W4404821554
 https://openalex.org/W4406365831
 https://openalex.org/W581977681
 https://openalex.org/W72392028
